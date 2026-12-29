@@ -2,7 +2,7 @@
 
 Shivam Raj
 
-I used AI tools (Claude) for this assignment, both the code and the written answers, and for FishBazzar, the project linked below.
+I used AI tools for this assignment, both the code and the written answers, and for FishBazzar, the project linked below.
 
 | Question | Where |
 |---|---|
